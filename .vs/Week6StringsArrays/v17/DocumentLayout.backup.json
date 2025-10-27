@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RinX\\source\\repos\\Week6StringsArrays\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E9C7AB5-BCC7-4129-AE74-B34F2B001BAA}|ARRAYS\\ARRAYS.csproj|c:\\users\\rinx\\source\\repos\\week6stringsarrays\\arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E9C7AB5-BCC7-4129-AE74-B34F2B001BAA}|ARRAYS\\ARRAYS.csproj|solutionrelative:arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9C58180-01A0-4E55-BA07-56623A3C8945}|Week6StringsArrays\\Week6StringsArrays.csproj|c:\\users\\rinx\\source\\repos\\week6stringsarrays\\week6stringsarrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9C58180-01A0-4E55-BA07-56623A3C8945}|Week6StringsArrays\\Week6StringsArrays.csproj|solutionrelative:week6stringsarrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\RinX\\source\\repos\\Week6StringsArrays\\ARRAYS\\Program.cs",
+              "RelativeDocumentMoniker": "ARRAYS\\Program.cs",
+              "ToolTip": "C:\\Users\\RinX\\source\\repos\\Week6StringsArrays\\ARRAYS\\Program.cs*",
+              "RelativeToolTip": "ARRAYS\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:13:24.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\RinX\\source\\repos\\Week6StringsArrays\\Week6StringsArrays\\Program.cs",
+              "RelativeDocumentMoniker": "Week6StringsArrays\\Program.cs",
+              "ToolTip": "C:\\Users\\RinX\\source\\repos\\Week6StringsArrays\\Week6StringsArrays\\Program.cs",
+              "RelativeToolTip": "Week6StringsArrays\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T12:14:51.184Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

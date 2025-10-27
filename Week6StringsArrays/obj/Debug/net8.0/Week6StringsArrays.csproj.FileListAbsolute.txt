@@ -1,0 +1,14 @@
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\bin\Debug\net8.0\Week6StringsArrays.exe
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\bin\Debug\net8.0\Week6StringsArrays.deps.json
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\bin\Debug\net8.0\Week6StringsArrays.runtimeconfig.json
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\bin\Debug\net8.0\Week6StringsArrays.dll
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\bin\Debug\net8.0\Week6StringsArrays.pdb
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\Week6StringsArrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\Week6StringsArrays.AssemblyInfoInputs.cache
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\Week6StringsArrays.AssemblyInfo.cs
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\Week6StringsArrays.csproj.CoreCompileInputs.cache
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\Week6StringsArrays.dll
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\refint\Week6StringsArrays.dll
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\Week6StringsArrays.pdb
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\Week6StringsArrays.genruntimeconfig.cache
+C:\Users\RinX\source\repos\Week6StringsArrays\Week6StringsArrays\obj\Debug\net8.0\ref\Week6StringsArrays.dll
